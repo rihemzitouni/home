@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rihemzitouni.github.io/home/sitemap.xml
